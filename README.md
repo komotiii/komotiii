@@ -3,8 +3,6 @@
 **Web App Development @ Freelance (2025-2026)**<br>
 **Long-term Intern, Data Team @ Education Company**
 
-🌐 **Homepage & Detailed Portfolio:** [komotiii.github.io](https://komotiii.github.io/)
-
 ---
 
 ## 🛠 My Core Stack
